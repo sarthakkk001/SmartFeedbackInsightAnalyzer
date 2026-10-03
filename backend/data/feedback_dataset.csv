@@ -1,0 +1,85 @@
+feedback_text,sentiment,category
+"The professor explained complex machine learning algorithms with crystal clarity and lots of practical examples.",Positive,Faculty
+"Professors are always available during office hours and very helpful with doubts.",Positive,Faculty
+"Faculty members are knowledgeable and extremely encouraging to students.",Positive,Faculty
+"Teaching methodology is modern, interactive and very motivating.",Positive,Faculty
+"The lecturer barely prepares for class and simply reads slides verbatim without explaining anything.",Negative,Faculty
+"Professor arrives 20 minutes late repeatedly and cancels lectures without notice.",Negative,Faculty
+"Faculty is biased and refuses to answer questions in lab sessions.",Negative,Faculty
+"Teachers rarely reply to emails and do not provide exam guidance.",Negative,Faculty
+"The teacher follows the standard syllabus adequately without extra information.",Neutral,Faculty
+"Faculty is average, some lectures are interesting while others are ordinary.",Neutral,Faculty
+"The instructor covers textbook chapters on time.",Neutral,Faculty
+"Computer lab systems are high spec and run simulations smoothly without lag.",Positive,Infrastructure
+"High speed campus WiFi is consistent throughout the entire library and academic blocks.",Positive,Infrastructure
+"Smart boards and audio visual equipment in all lecture halls work great.",Positive,Infrastructure
+"The new robotics laboratory has world class equipment and fast workstations.",Positive,Infrastructure
+"Internet disconnects every 10 minutes in the hostel and academic building.",Negative,Infrastructure
+"Broken chairs, flickering lights and non functional air conditioners in seminar hall.",Negative,Infrastructure
+"Lab computers have outdated software, broken mice and frequent blue screens.",Negative,Infrastructure
+"The power backup generator fails frequently during practical examinations.",Negative,Infrastructure
+"Network speed is moderate, suitable for browsing but slow for heavy downloads.",Neutral,Infrastructure
+"Lab infrastructure is decent and meets basic testing requirements.",Neutral,Infrastructure
+"The campus building is functional though showing normal wear and tear.",Neutral,Infrastructure
+"The updated curriculum includes cutting edge cloud computing and AI topics.",Positive,Academics
+"Assignments and project rubrics challenge us and prepare us well for real jobs.",Positive,Academics
+"Exams test conceptual understanding rather than rote memorization.",Positive,Academics
+"Elective course choices are diverse and aligned with industry standards.",Positive,Academics
+"Syllabus is outdated by ten years and teaches deprecated programming frameworks.",Negative,Academics
+"Course workload is poorly distributed, with four heavy project deadlines on the same week.",Negative,Academics
+"Grading criteria is arbitrary and inconsistent across different sections.",Negative,Academics
+"Lack of practical exposure and purely theoretical exams that do not help our career.",Negative,Academics
+"Syllabus follows standard university guidelines.",Neutral,Academics
+"Midterm exams covered the topics taught in class reasonably.",Neutral,Academics
+"Course pace is standard and textbooks are accessible in digital format.",Neutral,Academics
+"Library reading rooms are quiet, spacious, well ventilated and open till late night.",Positive,Facilities
+"Hostel rooms are clean, well maintained, with prompt maintenance response.",Positive,Facilities
+"Sports ground and gymnasium facilities have top tier equipment and coaches.",Positive,Facilities
+"Campus medical clinic has caring staff and provides quick first aid assistance.",Positive,Facilities
+"Restrooms in block C are unsanitary and water taps are leaking continuously.",Negative,Facilities
+"Hostel water supply is irregular and maintenance requests take weeks to address.",Negative,Facilities
+"Library needs more copies of core engineering textbooks as they are always checked out.",Negative,Facilities
+"Gym equipment is damaged and nobody repairs the treadmill or weights.",Negative,Facilities
+"Hostel accommodation is adequate with basic amenities provided.",Neutral,Facilities
+"Library has standard seating capacity and basic catalog search.",Neutral,Facilities
+"Water coolers are functioning across each floor.",Neutral,Facilities
+"Cafeteria serves healthy, delicious meals with a wide variety of cuisines at fair prices.",Positive,Campus Services
+"Campus shuttle bus runs punctually every 15 minutes across all stops.",Positive,Campus Services
+"Placement training cell offers stellar mock interviews and resume reviews.",Positive,Campus Services
+"Administrative office handles transcript verification quickly and politely.",Positive,Campus Services
+"Canteen food quality is poor, unhygienic and prices have gone up without reason.",Negative,Campus Services
+"Bus service is overcrowded and skips designated student stops without warning.",Negative,Campus Services
+"Administrative office is unresponsive and student scholarship paperwork is delayed for months.",Negative,Campus Services
+"Placement support was disappointing and promised companies did not arrive.",Negative,Campus Services
+"Canteen menu is standard with daily specials.",Neutral,Campus Services
+"Campus transportation runs on normal schedules most days.",Neutral,Campus Services
+"Student administrative desk took two days to issue ID card replacement.",Neutral,Campus Services
+"The annual cultural festival and technical hackathon were superbly organized and memorable.",Positive,Others
+"Student clubs provide amazing peer networking and leadership opportunities.",Positive,Others
+"Disciplinary committee handles grievances fairly and with transparency.",Positive,Others
+"Campus security staff are polite, vigilant and maintain student safety.",Positive,Others
+"Lack of clear communication from college administration regarding event schedules.",Negative,Others
+"Student council election was unorganized and communication was chaotic.",Negative,Others
+"Security guards are rude to visiting parents and verify badges aggressively.",Negative,Others
+"Parking spaces are mismanaged causing severe traffic bottlenecks every morning.",Negative,Others
+"Campus events are organized periodically according to the calendar.",Neutral,Others
+"General campus environment is calm during regular days.",Neutral,Others
+"College rules and guidelines are posted on the notice board.",Neutral,Others
+"The data structures professor provides detailed line by line code reviews.",Positive,Faculty
+"Wi-Fi signal strength is weak on upper floors of mechanical department.",Negative,Infrastructure
+"Calculus lectures are very engaging and clear.",Positive,Faculty
+"Hostel mess food causes stomach issues and hygiene inspections are absent.",Negative,Campus Services
+"Career fairs brought top tier tech firms for internship hiring.",Positive,Campus Services
+"Exam scheduling gave zero study gap days between three core subjects.",Negative,Academics
+"Study pods in the library are extremely convenient for collaborative projects.",Positive,Facilities
+"Air conditioning in auditorium stopped working midway through the guest lecture.",Negative,Facilities
+"Professors encourage research publication and guide us during weekends.",Positive,Faculty
+"Elevators in main academic building are constantly under repair forcing students to climb 6 flights.",Negative,Infrastructure
+"The university software portal crashes whenever course registration opens.",Negative,Infrastructure
+"Online portal interface is intuitive and grade reports are available instantly.",Positive,Infrastructure
+"Chemistry lab chemical reagents are expired and safety goggles are missing.",Negative,Facilities
+"Robotics lab mentors are patient and provide high quality technical guidance.",Positive,Faculty
+"The cafeteria breakfast is fresh, warm and reasonably priced.",Positive,Campus Services
+"The academic calendar is maintained properly without unnecessary delays.",Neutral,Academics
+"Faculty delivered lectures as scheduled in the timetable.",Neutral,Faculty
+"Standard facilities are available in the department block.",Neutral,Facilities
