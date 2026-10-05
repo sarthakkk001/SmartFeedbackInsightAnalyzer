@@ -9,7 +9,7 @@ CREATE TABLE IF NOT EXISTS users (
     email VARCHAR(120) NOT NULL UNIQUE,
     password_hash VARCHAR(255) NOT NULL,
     role ENUM('Admin', 'Student', 'Faculty') NOT NULL DEFAULT 'Student',
-    department VARCHAR(100) DEFAULT 'Computer Science',
+    department VARCHAR(100) DEFAULT 'CSE',
     status ENUM('Active', 'Inactive') DEFAULT 'Active',
     created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );

@@ -1,12 +1,14 @@
 import React from 'react';
-import { Search, Bell, HelpCircle, User, ShieldCheck } from 'lucide-react';
+import { Search, Bell, Shield, GraduationCap, User } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
 
 const Navbar = ({ title, subtitle }) => {
-  const { user, isAdmin } = useAuth();
+  const { user, isAdmin, isFaculty } = useAuth();
 
-  const displayName = user?.name || (isAdmin ? 'Dr. Sarthak Chaudhari' : 'Rohit');
+  const displayName = user?.name || (isAdmin ? 'Dr. Sarthak Chaudhari' : 'Rohit Kumar');
   const displayRole = user?.role || (isAdmin ? 'Admin' : 'Student');
+  const dept = user?.department || 'General';
+
   const initials = displayName
     .split(' ')
     .map((n) => n[0])
@@ -15,54 +17,54 @@ const Navbar = ({ title, subtitle }) => {
     .toUpperCase();
 
   return (
-    <header className="h-16 border-b border-slate-800/80 bg-[#0c1527] px-6 flex items-center justify-between sticky top-0 z-20 shadow-sm">
+    <header className="h-16 border-b border-slate-200 bg-white px-6 flex items-center justify-between sticky top-0 z-20 shadow-sm">
       <div>
-        {title && <h2 className="text-base font-bold text-white tracking-tight">{title}</h2>}
-        {subtitle && <p className="text-[11px] text-slate-400">{subtitle}</p>}
+        {title && <h2 className="text-base font-bold text-slate-900 tracking-tight">{title}</h2>}
+        {subtitle && <p className="text-[11px] text-slate-500">{subtitle}</p>}
       </div>
 
       <div className="flex items-center gap-3.5">
-        {/* Quick Search */}
-        <div className="relative hidden md:block">
-          <Search className="w-3.5 h-3.5 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2" />
-          <input
-            type="text"
-            placeholder="Search feedback, faculty..."
-            className="bg-[#131e38] border border-slate-700/70 rounded-full pl-8 pr-4 py-1.5 text-xs text-white placeholder-slate-400 focus:outline-none focus:border-blue-500 w-56 transition shadow-inner"
-          />
+        {/* Department Badge */}
+        <div className="hidden sm:flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-100 border border-slate-200 text-xs font-semibold text-slate-700">
+          {isFaculty ? (
+            <GraduationCap className="w-3.5 h-3.5 text-brand-600" />
+          ) : isAdmin ? (
+            <Shield className="w-3.5 h-3.5 text-purple-600" />
+          ) : (
+            <User className="w-3.5 h-3.5 text-emerald-600" />
+          )}
+          <span>{isAdmin ? 'All Departments (Super Admin)' : `Dept: ${dept}`}</span>
         </div>
 
-        {/* Help Center */}
-        <button
-          onClick={() =>
-            alert(
-              "Smart Feedback Insight Analyzer\n\nAdmin: Dr. Sarthak Chaudhari (admin@college.edu)\nStudent: Rohit (student@college.edu)\n\nFeatures:\n- Real-time TF-IDF & ML Sentiment Analysis\n- Multi-category Institutional Tagging\n- Trend Forecasting and Action Items"
-            )
-          }
-          className="flex items-center gap-1.5 text-xs font-medium text-slate-300 hover:text-white px-2.5 py-1.5 rounded-lg hover:bg-slate-800/60 transition"
-        >
-          <HelpCircle className="w-4 h-4 text-slate-400" />
-          <span className="hidden sm:inline">Help Center</span>
-        </button>
-
         {/* Notifications */}
-        <button className="relative p-2 rounded-lg text-slate-300 hover:text-white hover:bg-slate-800/60 transition">
+        <button
+          className="relative p-2 rounded-xl text-slate-500 hover:text-slate-800 hover:bg-slate-100 transition border border-slate-200"
+          title="Notifications"
+        >
           <Bell className="w-4 h-4" />
-          <span className="w-2 h-2 rounded-full bg-blue-500 absolute top-1.5 right-1.5 ring-2 ring-[#0c1527]" />
+          <span className="w-2 h-2 rounded-full bg-brand-600 absolute top-1.5 right-1.5" />
         </button>
 
         {/* User Profile Pill */}
-        <div className="flex items-center gap-2.5 pl-2 border-l border-slate-800">
-          <div className="w-8 h-8 rounded-full bg-gradient-to-tr from-blue-600 to-indigo-500 flex items-center justify-center text-white text-xs font-bold ring-2 ring-blue-500/30 shadow">
+        <div className="flex items-center gap-2.5 pl-2 border-l border-slate-200">
+          <div className="w-8 h-8 rounded-full bg-brand-600 flex items-center justify-center text-white text-xs font-bold shadow-sm">
             {initials}
           </div>
-          <div className="hidden lg:block text-left">
-            <p className="text-xs font-bold text-white leading-tight">{displayName}</p>
+          <div className="hidden md:block text-left">
+            <p className="text-xs font-bold text-slate-900 leading-tight">{displayName}</p>
             <div className="flex items-center gap-1 mt-0.5">
-              <span className={`text-[10px] font-semibold ${isAdmin ? 'text-purple-400' : 'text-blue-400'}`}>
+              <span
+                className={`text-[10px] font-semibold ${
+                  isAdmin
+                    ? 'text-purple-600'
+                    : isFaculty
+                    ? 'text-brand-600'
+                    : 'text-emerald-600'
+                }`}
+              >
                 {displayRole}
               </span>
-              <span className="text-[10px] text-slate-500">• {user?.department || 'Computer Science'}</span>
+              <span className="text-[10px] text-slate-400">• {dept}</span>
             </div>
           </div>
         </div>
